@@ -1,4 +1,5 @@
 **# Minimum Specs**
+
 The minimum supported specs are that of the Raspberry Pi 4, 4GB model
 
 Quad core 1.5Ghz CPU (must be 64 bit)
@@ -15,3 +16,7 @@ GreenBTC The original cultivated land in Chia can be used without additional map
 Install the Windows installer - [GreenBTC Blockchain Windows](https://github.com/greenbtc/greenbtc-blockchain/releases/download/1.6.2/GreenBTCSetup-1.6.2.exe)
 
 As the GreenBTC code signing certificate is new you will likely have to ask to keep the download and when you run the installer, you will have to choose "More Info" and "Run Anyway" to be able to run the installer. There is no need to use the command line. Some Windows anti-virus applications are seeing the download as a false positive. You can see the entire source code and build method here so we think it's safe for you to ask those tools to ignore it. Running the installer while plotting on a previous version will stop your plotting process, so be careful.
+
+
+
+
