@@ -8,6 +8,7 @@ Starting with Chia version 1.3.5, Python 3.10 is supported. The minimum supporte
 For Chia versions prior to 1.3.5, only Python 3.7, 3.8, and 3.9 are supported
 
 * Drive format support
+
 GreenBTC plot files are at least 108GB in size (for K32). To plot successfully requires drives formatted to support large files; e.g. NTFS, APFS, exFAT, ext4, etc. Do not use drives with FAT formatting (FAT12, FAT16, or FAT32) or else plotting will fail. Future versions of Chia will check for unsupported drives, but for now it's up to each user to check their drive format.
 GreenBTC The original cultivated land in Chia can be used without additional mapping.
 
